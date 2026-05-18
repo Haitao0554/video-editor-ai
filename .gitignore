@@ -1,0 +1,43 @@
+# 环境变量
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# 视频文件（不上传到仓库）
+input/*.mp4
+input/*.avi
+input/*.mov
+input/*.mkv
+output/*.mp4
+output/*.avi
+output/*.mov
+output/*.mkv
+temp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# Docker
+*.log
+
+# Azure
+*.pfx
+*.pem

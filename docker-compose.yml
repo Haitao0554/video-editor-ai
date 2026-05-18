@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  video-editor:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - ./temp:/app/temp
+    env_file:
+      - .env
+    restart: unless-stopped
